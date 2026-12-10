@@ -8,7 +8,7 @@ class Constructor1 extends Constructor{
             System.out.println("in Constructor1");
         }
 }
-class Constructor2 extends Constructor1{
+class Constructor2{
     public static void main(String[] args){
         new Constructor2();
     }

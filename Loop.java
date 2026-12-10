@@ -44,14 +44,48 @@ public class Loop {
         System.out.println(" "+marks[4]);
 
 
+        int fact=1;
+        for(int n=1;n<=5;n++){
+            fact*=n;
+        }
+        System.out.println(fact);
+
+
         //do-while
         int a=1;
         do{
             System.out.println(a);
             a++;
         }while(a<8);
+
+
+        int q=1;
+        int sum1=0;
+        do{
+            sum1+=q;
+            q++;
+        }while(q<=5); 
+        System.out.println(sum1);
+
+        for(int w=1;w<=30;w++){
+            if(w%5==0){
+                continue;
+            }
+            System.out.println(w);
+        }
+    
+        int choice;
+        do{
+            System.out.println("Groups");
+            System.out.println("1.Boynextdoor");
+            System.out.println("2.Enhypen");
+            System.out.println("3.Cortis");
+            System.out.println("4.TXT");
+            System.out.println("5.ILLIT");
+            System.out.println("6.LNGSHOT");
+            choice=scan.nextInt();
+        }while(choice>0 && choice<7);
         scan.close();
     }
 
 }
-//i don't know what is the range of each data type and what range values to put in small, long, int, float, double, 
