@@ -1,6 +1,6 @@
 import java.util.Scanner;
 public class Unit {
-    public static void main(String[] args){
+    public static void main(String1[] args){
         Scanner s=new Scanner(System.in);
         System.out.println("Enter the units:");
         int units=s.nextInt();

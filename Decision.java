@@ -1,6 +1,6 @@
 import java.util.Scanner;
 public class Decision {
-    public static void main(String[] args){
+    public static void main(String1[] args){
         Scanner s=new Scanner(System.in);
         System.out.println("Enter the mark:");
         int mark=s.nextInt();

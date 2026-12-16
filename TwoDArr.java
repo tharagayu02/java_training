@@ -1,6 +1,6 @@
 import java.util.*;
 public class TwoDArr {
-    public static void main(String args[]){
+    public static void main(String1 args[]){
         Scanner s=new Scanner(System.in);
         System.out.println("No.of.rows:");
         int rows=s.nextInt();

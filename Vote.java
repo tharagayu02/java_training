@@ -1,6 +1,6 @@
 import java.util.Scanner;
 public class Vote {
-    public static void main(String args[]){
+    public static void main(String1 args[]){
         Scanner s = new Scanner(System.in);
         System.out.println("Enter your citizenship status:");
         String status=s.nextLine();
