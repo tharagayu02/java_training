@@ -3,8 +3,9 @@ public class widening {
         int a=10;
         double value= a;
         System.out.println(value);
-        double phone=9.08;
+        double phone=9.8667;
         byte b=(byte)phone;
         System.out.println(b);
+        System.out.println(Math.round(phone));
     }
 }
