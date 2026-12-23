@@ -12,7 +12,7 @@ class B extends A{
     B(){
         System.out.println("In B");
     }
-    
+    @Override
     void display(){
         System.out.println(super.name);
         super.display();
@@ -20,8 +20,13 @@ class B extends A{
 }
 public class Super extends B{
     public static void main(String[] args){
-        B obj=new B();
-        System.out.println(obj.name);
+        A obj=new B();
+        //downcasting
+        if(obj instanceof B){
+            System.out.println(((B) obj).name);
+        }else{
+            System.out.println(obj.name);
+        }
         obj.display();
     }
 }
