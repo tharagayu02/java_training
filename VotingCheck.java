@@ -130,31 +130,77 @@ import java.util.Scanner;
 //     }
 // }
 
-class InvalidMarksException extends RuntimeException{
-    InvalidMarksException(String message){
+// 
+// import java.util.*;
+// public class VotingCheck{
+//     public static void main(String[] args){
+//         Scanner s=new Scanner(System.in);
+//         try{
+//             double price = s.nextDouble();
+//             double quantity=s.nextDouble();
+
+//             if(price<=0){
+//                 throw new Exception("Price cannot be zer or negative");
+//             }
+//             if(quantity<0){
+//                 throw new Exception("Quantity cannot be negative");
+//             }
+//             if(quantity==0){
+//                 System.out.println("Please select at least one product!");
+//             }else{
+//                 System.out.println("Total amount: "+(price*quantity));
+//             }
+//         }
+//         catch(InputMismatchException e){
+//             System.out.println("Invalid input");
+//         }
+//         catch(Exception e){
+//             System.out.println(e.getMessage());
+//         }
+//         s.close();
+//     }
+// }
+
+
+/*Write a Java program to borrow books from a library. 
+Total available books = 30. 
+Get the number of books required from the user.
+• If the requested books exceed available books, throw a custom exception named BooksNotAvailableException.
+• If the requested quantity is zero or negative, throw an IllegalArgumentException.
+• Otherwise, update the available book count and display the remaining books.
+• Handle exceptions using try-catch.*/
+
+
+import java.util.*;
+import java.util.Scanner;
+class BooksNotAvailableException extends RuntimeException{
+    BooksNotAvailableException(String message){
         super(message);
     }
 }
-public class VotingCheck {
-    void checkMark(int mark) throws InvalidMarksException {
-        if(mark<0 || mark>100){
-            throw new InvalidMarksException("Invalid mark");
+public class VotingCheck{
+    int availableBooks=30;
+    void checkBook(int booksRequired){
+        if(booksRequired>availableBooks){
+            throw new BooksNotAvailableException("requested books exceed available books");
         }
-        if(mark<35){
-            System.out.println("Failed");
+        if(booksRequired<=0){
+            throw new IllegalArgumentException("requested quantity is zero or negative");
         }
-        else{
-            System.out.println("Passed");
+        System.out.println("Remaining books:"+(availableBooks-booksRequired));
+    }
+    public static void main(String[] args){
+        Scanner s=new Scanner(System.in);
+        int booksRequired=s.nextInt();
+        VotingCheck v=new VotingCheck();
+        try{
+            v.checkBook(booksRequired);
+        }
+        catch(IllegalArgumentException e){
+            System.out.println(e.getMessage());
+        }
+        catch(BooksNotAvailableException e){
+            System.out.println(e.getMessage());
         }
     }
-public static void main(String[] args){
-    Scanner s=new Scanner(System.in);
-    int mark=s.nextInt();
-    VotingCheck v=new VotingCheck();
-    try{
-        v.checkMark(mark);
-    }catch(InvalidMarksException e){
-        System.out.println(e.getMessage());
-    }
-}
 }
