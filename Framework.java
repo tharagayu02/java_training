@@ -175,14 +175,194 @@ import java.util.*;
 // }
 
 
+// public class Framework{
+//     public static void main(String[] args){
+//         HashMap<Integer,String> movies=new HashMap<>();
+//         movies.put(1,"abc");
+//         movies.put(2,"pqr");
+//         movies.put(3,"xyz");
+//         movies.put(4,"def");
+//         for(Map.Entry<Integer,String> entry : movies.entrySet());
+//            System.out.println(entry.getKey());
+//     }
+// }
+
+
+// import java.util.HashMap;
+// import java.util.LinkedHashMap;
+// import java.util.Map;
+// import java.util.TreeMap;
+
+// public class EmployeeMapDemo {
+//     public static void main(String[] args) {
+//         Map<Integer, String> hashMap = new HashMap<>();
+        
+//         // Method 1: put() - Insert key-value pairs
+//         hashMap.put(103, "Kiran");
+//         hashMap.put(101, "Ravi");
+//         hashMap.put(102, "Asha");
+
+//         // Method 2: putIfAbsent() - Adds only if ID 101 is not already present
+//         hashMap.putIfAbsent(101, "DuplicateRavi");
+//         hashMap.putIfAbsent(104, "Divya");
+
+//         // Method 3: get() - Retrieve employee name by ID
+//         System.out.println("HashMap get(102): " + hashMap.get(102));
+
+//         // Method 4: containsKey() - Check if Employee ID exists
+//         System.out.println("HashMap containsKey(103): " + hashMap.containsKey(103));
+
+//         // Method 5: remove() - Delete employee by ID
+//         hashMap.remove(104);
+//         System.out.println("HashMap final: " + hashMap);
+
+
+//         // ==========================================
+//         // 2. LinkedHashMap (Maintains Insertion Order)
+//         // ==========================================
+//         Map<Integer, String> linkedMap = new LinkedHashMap<>();
+//         linkedMap.put(203, "Steve");
+//         linkedMap.put(201, "Dustin");
+//         linkedMap.put(202, "Max");
+
+//         // Method 1: getOrDefault() - Returns fallback if ID is missing
+//         System.out.println("\nLinkedHashMap getOrDefault(205): " + linkedMap.getOrDefault(205,"default"));
+
+//         // Method 2: containsValue() - Check if Employee Name exists
+//         System.out.println("LinkedHashMap containsValue('Dustin'): " + linkedMap.containsValue("Dustin"));
+
+//         // Method 3: replace() - Update value only if key already exists
+//         linkedMap.replace(202, "Maxine");
+
+//         // Method 4: keySet() - Get all Employee IDs in insertion order
+//         System.out.println("LinkedHashMap keySet: " + linkedMap.keySet());
+
+//         // Method 5: entrySet() - Iterate through ID -> Name pairs
+//         System.out.println("LinkedHashMap entries:");
+//         for (Map.Entry<Integer, String> entry : linkedMap.entrySet()) {
+//             System.out.println("  ID: " + entry.getKey() + " -> Name: " + entry.getValue());
+//         }
+
+
+//         // ==========================================
+//         // 3. TreeMap (Sorted by Employee ID Ascending)
+//         // ==========================================
+//         TreeMap<Integer, String> treeMap = new TreeMap<>();
+//         treeMap.put(304, "Arun");
+//         treeMap.put(301, "Banu");
+//         treeMap.put(303, "Charan");
+//         treeMap.put(302, "Deepa");
+
+//         // Method 1: firstKey() - Lowest Employee ID
+//         System.out.println("\nTreeMap firstKey: " + treeMap.firstKey());
+
+//         // Method 2: lastKey() - Highest Employee ID
+//         System.out.println("TreeMap lastKey: " + treeMap.lastKey());
+
+//         // Method 3: higherKey() - Next Employee ID strictly greater than 302
+//         System.out.println("TreeMap higherKey(302): " + treeMap.higherKey(302));
+
+//         // Method 4: lowerKey() - Previous Employee ID strictly less than 303
+//         System.out.println("TreeMap lowerKey(303): " + treeMap.lowerKey(303));
+
+//         // Method 5: descendingMap() - Reverse sorted view by Employee ID
+//         System.out.println("TreeMap descendingMap: " + treeMap.descendingMap());
+//     }
+// }
+
+import java.util.function.Function;
+// public class Framework{
+//     public static void main(String[] args){
+//         List nums=new ArrayList();
+//         nums.add(1);
+//         nums.add("java");
+//         nums.add(2);
+//         System.out.println(nums);
+//     }
+// }
+
+// class box<T>{
+//     T value;
+//     box(T Value){
+//         value=Value;
+//     }
+//     void display(){
+//         System.out.println(value);
+//     }
+// }
+// public class Framework{
+//     public static void main(String[] args){
+//         box<Integer> obj1=new box<>(200);
+//         box<String> obj2=new box<>("java");
+//         box<Double> obj3=new box<>(20.03);
+//         obj1.display();
+//         obj2.display();
+//         obj3.display();
+//     }
+// }
+
+
+    // public static <T,U> void display(T value,U value1){
+    //     System.out.println(value);
+    //     System.out.println(value1);
+    // }
+    // public static void main(String[] args){
+    //     display(100,21.33);
+    //     display("java",100);
+    //     display(20.03,false);
+    //     display(true,'A');
+
+    // }
+// }
+
+
+//     public static void main(String args[]){
+//         BiFunction<Integer, Integer, Integer> add = (a,b)->{
+//             int result=a+b;
+//             return result;
+//         };
+//         System.out.println(add.apply(10,20));
+//     }
+// }
+
+
+
+//     public static void main(String args[]){
+//         ArrayList<Integer> nums= new ArrayList<>();
+//         nums.add(1); 
+//         nums.add(2);
+//         nums.add(3);
+//         nums.add(4);
+//         nums.add(5);
+//         nums.forEach(num -> {
+//             if(num%2==0){
+//                 System.out.println("Even"+num);
+//             }else{
+//                 System.out.println("odd");
+//             }
+//         });
+//     }
+// }
+
+ 
+//     public static void main(String[] args){
+//         BiFunction<Integer, Integer, Integer> mul = (a,b)->{
+//             int result=a*b;
+//             return result;
+//         };
+//         System.out.println(mul.apply(10,20));
+//     }
+// }
+
+
+interface InnerFramework {
+    int calculate(int n1);
+}
 public class Framework{
     public static void main(String[] args){
-        HashMap<Integer,String> movies=new HashMap<>();
-        movies.put(1,"abc");
-        movies.put(2,"pqr");
-        movies.put(3,"xyz");
-        movies.put(4,"def");
-        for(Map.Entry<Integer,String> entry : movies.entrySet());
-           System.out.println(entry.getKey());
+        InnerFramework mul = num -> num*num*num;
+        System.out.println(mul.calculate(10));
     }
 }
+
+
